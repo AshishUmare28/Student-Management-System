@@ -51,7 +51,7 @@ def add_student():
 
     print("Student added successfully!")
 
- def display_students():
+def display_students():
     students = read_students()
 
     if not students:
@@ -60,3 +60,16 @@ def add_student():
 
     for s in students:
         print(s)
+
+def search_student():
+    students = read_students()
+
+    sid = input("Enter Student ID: ")
+
+    for s in students:
+        if s["ID"] == sid:
+            print("Student Found!")
+            print(s)
+            return
+
+    print("Student not found!")
